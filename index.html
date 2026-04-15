@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <title>Renda Extra Online | Oportunidade Exclusiva</title>
+  <meta name="description" content="Trabalhe online e aumente seus ganhos. Acesso imediato à plataforma que está mudando vidas. Vagas limitadas.">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: linear-gradient(145deg, #0a0c10 0%, #0f1117 100%);
+      font-family: 'Segoe UI', system-ui, -apple-system, 'Inter', 'Poppins', Roboto, sans-serif;
+      color: #f0f3fa;
+      padding: 20px 16px 60px;
+      min-height: 100vh;
+    }
+
+    /* container premium */
+    .card {
+      max-width: 560px;
+      margin: 0 auto;
+      background: rgba(18, 22, 30, 0.85);
+      backdrop-filter: blur(2px);
+      border-radius: 48px;
+      padding: 24px 22px 40px;
+      box-shadow: 0 25px 45px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.05);
+      transition: transform 0.2s ease;
+    }
+
+    /* área da imagem com moldura elegante */
+    .image-wrapper {
+      background: linear-gradient(135deg, #ff416c, #ff4b2b);
+      padding: 4px;
+      border-radius: 36px;
+      box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.5);
+      margin-bottom: 20px;
+      transition: all 0.2s;
+      cursor: pointer;
+    }
+
+    .image-inner {
+      background: #0b0e14;
+      border-radius: 32px;
+      overflow: hidden;
+    }
+
+    .hero-img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 32px;
+      transition: transform 0.4s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+    }
+
+    .hero-img:hover {
+      transform: scale(1.01);
+    }
+
+    /* badges / selos */
+    .badge-group {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin: 12px 0 10px;
+      flex-wrap: wrap;
+    }
+
+    .badge {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(4px);
+      padding: 6px 18px;
+      border-radius: 60px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      color: #ffd966;
+      border: 0.5px solid rgba(255, 215, 0, 0.3);
+    }
+
+    .badge i {
+      margin-right: 6px;
+      font-style: normal;
+    }
+
+    h1 {
+      font-size: 1.9rem;
+      font-weight: 800;
+      background: linear-gradient(120deg, #FFFFFF, #FFD966, #FFA07A);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      margin: 20px 0 8px;
+      letter-spacing: -0.3px;
+    }
+
+    .highlight {
+      background: linear-gradient(120deg, #FFE5B4, #FFB347);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      font-weight: 800;
+    }
+
+    .sub {
+      font-size: 1.05rem;
+      line-height: 1.4;
+      color: #cbd5e6;
+      margin-bottom: 16px;
+      padding: 0 8px;
+    }
+
+    .benefits {
+      background: rgba(0, 0, 0, 0.35);
+      border-radius: 28px;
+      padding: 16px 20px;
+      margin: 20px 0 18px;
+      text-align: left;
+      backdrop-filter: blur(4px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .benefits p {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 12px 0;
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+
+    .benefits span:first-child {
+      font-size: 1.4rem;
+    }
+
+    /* botão cta com pulsar melhorado */
+    .btn-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      background: linear-gradient(95deg, #E63E2E, #FF5E3A);
+      color: white;
+      font-weight: 800;
+      font-size: 1.45rem;
+      padding: 16px 20px;
+      width: 100%;
+      border: none;
+      border-radius: 60px;
+      text-decoration: none;
+      transition: all 0.25s;
+      box-shadow: 0 12px 25px -8px rgba(230, 62, 46, 0.5);
+      margin: 8px 0 18px;
+      letter-spacing: 0.5px;
+      cursor: pointer;
+      animation: pulseGlow 1.4s infinite ease-in-out;
+    }
+
+    @keyframes pulseGlow {
+      0% {
+        box-shadow: 0 8px 20px rgba(255, 75, 43, 0.4);
+        transform: scale(1);
+      }
+      55% {
+        box-shadow: 0 18px 30px rgba(255, 75, 43, 0.7);
+        transform: scale(1.02);
+      }
+      100% {
+        box-shadow: 0 8px 20px rgba(255, 75, 43, 0.4);
+        transform: scale(1);
+      }
+    }
+
+    .btn-cta:hover {
+      background: linear-gradient(95deg, #D32F2F, #F4511E);
+      transform: scale(1.01);
+      box-shadow: 0 14px 28px rgba(0, 0, 0, 0.4);
+    }
+
+    /* timer estilizado */
+    .timer-box {
+      background: #0b0e16;
+      border-radius: 48px;
+      padding: 12px 12px;
+      margin: 12px 0 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      border: 1px solid rgba(0, 255, 170, 0.25);
+      backdrop-filter: blur(8px);
+    }
+
+    .timer-icon {
+      background: #00c89620;
+      padding: 6px 12px;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      color: #2affb6;
+    }
+
+    .timer-display {
+      font-family: 'Courier New', 'Fira Mono', monospace;
+      font-weight: 800;
+      font-size: 2.1rem;
+      letter-spacing: 3px;
+      background: #00000066;
+      padding: 0 16px;
+      border-radius: 60px;
+      color: #0effb0;
+      text-shadow: 0 0 5px #00ffaa;
+    }
+
+    .timer-label {
+      font-size: 0.75rem;
+      color: #adb7cc;
+    }
+
+    /* links sociais (facebook, instagram, grupo) */
+    .social-links {
+      background: rgba(12, 15, 22, 0.7);
+      border-radius: 60px;
+      padding: 12px 18px;
+      margin: 28px 0 10px;
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      border: 0.5px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .social-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 8px 18px;
+      border-radius: 40px;
+      text-decoration: none;
+      color: #eef2ff;
+      font-weight: 600;
+      font-size: 0.85rem;
+      transition: all 0.2s;
+      backdrop-filter: blur(4px);
+      cursor: pointer;
+    }
+
+    .social-item:hover {
+      background: #ff4b2b30;
+      transform: translateY(-3px);
+      color: #ffcd94;
+    }
+
+    .social-item span {
+      font-size: 1.3rem;
+    }
+
+    .footer-note {
+      margin-top: 28px;
+      font-size: 0.7rem;
+      color: #8f9bb3;
+      border-top: 1px dashed #2a2f3f;
+      padding-top: 20px;
+      text-align: center;
+    }
+
+    /* responsivo */
+    @media (max-width: 500px) {
+      .card {
+        padding: 20px 16px 32px;
+      }
+      h1 {
+        font-size: 1.6rem;
+      }
+      .btn-cta {
+        font-size: 1.2rem;
+        padding: 14px 12px;
+      }
+      .timer-display {
+        font-size: 1.6rem;
+      }
+      .social-item {
+        padding: 6px 12px;
+        font-size: 0.75rem;
+      }
+    }
+
+    /* notificação flutuante */
+    .toast-notify {
+      position: fixed;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%) translateY(100px);
+      background: linear-gradient(95deg, #E63E2E, #FF5E3A);
+      color: white;
+      padding: 12px 24px;
+      border-radius: 60px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      z-index: 1000;
+      opacity: 0;
+      transition: all 0.3s ease;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+      white-space: nowrap;
+      pointer-events: none;
+    }
+    .toast-notify.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+    @media (max-width: 500px) {
+      .toast-notify {
+        white-space: normal;
+        text-align: center;
+        font-size: 0.8rem;
+        padding: 10px 18px;
+        max-width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="card">
+  <!-- IMAGEM com estilo aprimorado - CLICÁVEL direcionando para seu link -->
+  <div class="image-wrapper" id="imageClick">
+    <div class="image-inner">
+      <img class="hero-img" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 420'%3E%3Crect width='800' height='420' fill='%23111827'/%3E%3Cpath d='M0 0 L800 0 L800 420 L0 420 Z' fill='url(%23grad)'/%3E%3Cdefs%3E%3ClinearGradient id='grad' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23ff4b2b'/%3E%3Cstop offset='100%25' stop-color='%23ff416c'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='400' cy='210' r='190' fill='%23ffffff08'/%3E%3Ctext x='50%25' y='32%25' font-size='38' font-family='Arial,Black' font-weight='900' fill='%23FFE55C' text-anchor='middle' dominant-baseline='middle'%3EGANHE%3C/text%3E%3Ctext x='50%25' y='52%25' font-size='44' font-family='Arial,Black' font-weight='900' fill='%23FFFFFF' text-anchor='middle'%3ERENDA EXTRA!%3C/text%3E%3Ctext x='50%25' y='72%25' font-size='24' font-family='Arial' font-weight='bold' fill='%23FDD998' text-anchor='middle'%3ETRABALHE ONLINE E AUMENTE SEUS GANHOS!%3C/text%3E%3Ctext x='50%25' y='90%25' font-size='18' font-family='Arial' fill='%23FFCF9A' text-anchor='middle'%3E🚀 CLIQUE AQUI E GARANTA SUA VAGA! 🚀%3C/text%3E%3C/svg%3E"
+           alt="Banner GANHE RENDA EXTRA - Trabalhe Online">
+    </div>
+  </div>
+
+  <!-- badges de credibilidade -->
+  <div class="badge-group">
+    <div class="badge"><i>⭐</i> +2.300 membros ativos</div>
+    <div class="badge"><i>⚡</i> acesso imediato</div>
+    <div class="badge"><i>💸</i> pagamento semanal</div>
+  </div>
+
+  <h1>Transforme seu tempo livre em <span class="highlight">dinheiro real</span> 💰</h1>
+  <div class="sub">
+    Sem experiência, sem horário fixo. Milhares já estão colhendo resultados com esse método.
+  </div>
+
+  <!-- lista de benefícios rápida -->
+  <div class="benefits">
+    <p><span>✅</span> Trabalhe de qualquer lugar — só com celular ou PC</p>
+    <p><span>⏱️</span> Flexível: 1h por dia ou tempo integral</p>
+    <p><span>💎</span> Ganhos desde o primeiro dia + bônus exclusivo</p>
+    <p><span>🔒</span> Plataforma segura e suporte 24h</p>
+  </div>
+
+  <!-- Botão principal com seu link -->
+  <a href="https://777winee.com/?id=326472410" target="_blank" rel="noopener noreferrer" class="btn-cta" id="mainCta">
+    👉 QUERO COMEÇAR AGORA 👈
+  </a>
+
+  <!-- Timer interativo e oferta -->
+  <div class="timer-box">
+    <div class="timer-icon">⏳ OFERTA RELÂMPAGO</div>
+    <div class="timer-display" id="contador">05:00</div>
+    <div class="timer-label">min : seg</div>
+  </div>
+
+  <!-- Links sociais - TODOS direcionando para seu link principal -->
+  <div class="social-links">
+    <a href="https://777winee.com/?id=326472410" target="_blank" rel="noopener noreferrer" class="social-item" id="groupBtn"><span>👥</span> GRUPO VIP</a>
+    <a href="https://777winee.com/?id=326472410" target="_blank" rel="noopener noreferrer" class="social-item" id="fbBtn"><span>📘</span> SIGA NO FACEBOOK</a>
+    <a href="https://777winee.com/?id=326472410" target="_blank" rel="noopener noreferrer" class="social-item" id="igBtn"><span>📸</span> CONFIRA NO INSTAGRAM</a>
+  </div>
+
+  <div class="footer-note">
+    🌎 Oportunidade verificada | Centenas de depoimentos reais • Atualizado 2026
+  </div>
+</div>
+
+<!-- notificação flutuante -->
+<div id="toastMsg" class="toast-notify">🔗 Redirecionando para oferta exclusiva...</div>
+
+<script>
+  // SEU LINK PRINCIPAL - direcionamento único
+  const SEU_LINK = "https://777winee.com/?id=326472410";
+
+  // --------------------------------------------------------------
+  // 1. Timer regressivo de 5 minutos (ciclo contínuo)
+  // --------------------------------------------------------------
+  let tempoSegundos = 300;      // 5 minutos
+  const timerElement = document.getElementById('contador');
+  let timerInterval;
+
+  function formatTime(seconds) {
+    const mins = Math.floor(seconds / 60);
+    const secs = seconds % 60;
+    return `${mins.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')}`;
+  }
+
+  function updateTimerDisplay() {
+    if (timerElement) {
+      timerElement.innerText = formatTime(tempoSegundos);
+    }
+  }
+
+  function startTimer() {
+    if (timerInterval) clearInterval(timerInterval);
+    timerInterval = setInterval(() => {
+      if (tempoSegundos <= 0) {
+        tempoSegundos = 300;
+        updateTimerDisplay();
+        if (timerElement) {
+          timerElement.style.transition = '0.2s';
+          timerElement.style.textShadow = '0 0 10px #ff5500';
+          setTimeout(() => { timerElement.style.textShadow = '0 0 5px #00ffaa'; }, 400);
+        }
+      } else {
+        tempoSegundos--;
+        updateTimerDisplay();
+      }
+    }, 1000);
+  }
+
+  startTimer();
+
+  // --------------------------------------------------------------
+  // 2. Função de redirecionamento com notificação suave
+  // --------------------------------------------------------------
+  function redirectToOffer() {
+    const toast = document.getElementById('toastMsg');
+    toast.classList.add('show');
+    setTimeout(() => {
+      window.location.href = SEU_LINK;
+    }, 300);
+  }
+
+  // --------------------------------------------------------------
+  // 3. Configurar TODOS os elementos clicáveis para redirecionar para seu link
+  // --------------------------------------------------------------
+  
+  // Botão CTA principal
+  const mainButton = document.getElementById('mainCta');
+  if (mainButton) {
+    mainButton.addEventListener('click', (e) => {
+      e.preventDefault();
+      redirectToOffer();
+    });
+  }
+
+  // Botões sociais (já são links, mas garantimos que usam o mesmo destino)
+  const groupBtn = document.getElementById('groupBtn');
+  const fbBtn = document.getElementById('fbBtn');
+  const igBtn = document.getElementById('igBtn');
+  
+  [groupBtn, fbBtn, igBtn].forEach(btn => {
+    if (btn) {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        redirectToOffer();
+      });
+    }
+  });
+
+  // Imagem clicável
+  const imageWrapper = document.getElementById('imageClick');
+  if (imageWrapper) {
+    imageWrapper.addEventListener('click', (e) => {
+      e.preventDefault();
+      redirectToOffer();
+    });
+  }
+
+  // Benefícios também podem ser clicáveis? sim, para aumentar conversão (opcional)
+  const benefitsDiv = document.querySelector('.benefits');
+  if (benefitsDiv) {
+    benefitsDiv.style.cursor = 'pointer';
+    benefitsDiv.addEventListener('click', (e) => {
+      // evita que clique em elementos internos dispare duas vezes
+      if (e.target.tagName !== 'A') {
+        redirectToOffer();
+      }
+    });
+  }
+
+  // Timer box também pode ser clicável (gatilho extra)
+  const timerBox = document.querySelector('.timer-box');
+  if (timerBox) {
+    timerBox.style.cursor = 'pointer';
+    timerBox.addEventListener('click', () => {
+      redirectToOffer();
+    });
+  }
+
+  // Badges também direcionam (máxima conversão)
+  const badges = document.querySelectorAll('.badge');
+  badges.forEach(badge => {
+    badge.style.cursor = 'pointer';
+    badge.addEventListener('click', () => {
+      redirectToOffer();
+    });
+  });
+
+  // Título h1 também clicável
+  const titleH1 = document.querySelector('h1');
+  if (titleH1) {
+    titleH1.style.cursor = 'pointer';
+    titleH1.addEventListener('click', () => {
+      redirectToOffer();
+    });
+  }
+
+  // Footer note também
+  const footerNote = document.querySelector('.footer-note');
+  if (footerNote) {
+    footerNote.style.cursor = 'pointer';
+    footerNote.addEventListener('click', () => {
+      redirectToOffer();
+    });
+  }
+
+  // --------------------------------------------------------------
+  // 4. Auto-redirecionamento após 12 segundos (conversão passiva)
+  //    Apenas se o usuário não interagiu com nenhum clique
+  // --------------------------------------------------------------
+  let userInteracted = false;
+  let redirectTimeout;
+
+  function cancelAutoRedirect() {
+    if (redirectTimeout) {
+      clearTimeout(redirectTimeout);
+      redirectTimeout = null;
+    }
+  }
+
+  function markUserInteraction() {
+    if (!userInteracted) {
+      userInteracted = true;
+      cancelAutoRedirect();
+      console.log("Auto-redirecionamento cancelado - usuário já interagiu");
+    }
+  }
+
+  // Marca interação em qualquer clique que leve ao redirecionamento
+  document.querySelectorAll('.btn-cta, .social-item, #imageClick, .benefits, .timer-box, .badge, h1, .footer-note').forEach(el => {
+    el.addEventListener('click', () => {
+      markUserInteraction();
+    });
+  });
+
+  // Inicia contagem para auto-redirecionamento (12 segundos)
+  function startAutoRedirect() {
+    cancelAutoRedirect();
+    redirectTimeout = setTimeout(() => {
+      if (!userInteracted) {
+        // Mostra notificação e redireciona
+        const toast = document.getElementById('toastMsg');
+        toast.classList.add('show');
+        setTimeout(() => {
+          window.location.href = SEU_LINK;
+        }, 300);
+      }
+    }, 12000);
+  }
+
+  startAutoRedirect();
+
+  // --------------------------------------------------------------
+  // 5. Efeitos visuais e hover aprimorados
+  // --------------------------------------------------------------
+  if (timerBox) {
+    timerBox.addEventListener('mouseenter', () => {
+      timerBox.style.transition = '0.2s';
+      timerBox.style.borderColor = '#ffb347';
+    });
+    timerBox.addEventListener('mouseleave', () => {
+      timerBox.style.borderColor = 'rgba(0, 255, 170, 0.25)';
+    });
+  }
+
+  // Análise de conversão simulada (console)
+  console.log("Página carregada - Link de afiliado: " + SEU_LINK);
+  
+  // Pré-carregar link para acelerar redirecionamento (prefetch)
+  const linkPrefetch = document.createElement('link');
+  linkPrefetch.rel = 'prefetch';
+  linkPrefetch.href = SEU_LINK;
+  document.head.appendChild(linkPrefetch);
+</script>
+</body>
+</html>
